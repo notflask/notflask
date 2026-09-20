@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&vCenter=true&width=500&lines=hallo%2C+bin+flask;studiere+meinen+weg+zu+cybersicherheit" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&vCenter=true&width=500&lines=hallo%2C+bin+flask;studiere+meinen+weg+zu+informatik" alt="Typing SVG" />
 
 #### werkzeuge & technologien, die ich benutze
 

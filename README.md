@@ -15,7 +15,7 @@
 - [**chizik**](https://github.com/notflask/chizik) — schlanke http-server-bibliothek in c++
 - [**pomodoro**](https://github.com/notflask/pomodoro) — einfacher pomodoro-timer für unix
 - [**math**](https://github.com/notflask/math) — meine mathe-paper & typst-bibliotheken
-- [**energy-demand-predictor**](https://github.com/notflask/energy-demand-predictor) — prognose des stromverbrauchs mit machine learning
+- [**energy-demand-predictor**](https://github.com/notflask/energy-demand-predictor) — stromverbrauch in deutschland vorhersagen, lernprojekt
 - [**server-hardening-lab**](https://github.com/notflask/server-hardening-lab) — linux server hardening, labs & writeups
 - [**beginners-quest**](https://github.com/notflask/beginners-quest) — google ctf 2024, writeups & solver
 - [**skyba.dev**](https://github.com/notflask/skyba.dev) — meine webseite

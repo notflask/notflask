@@ -6,8 +6,15 @@
 
 #### projekte
 
-- [**grapedb**](https://github.com/notflask/grapedb) — leichtgewichtige, persistente Key-Value-Datenbank, geschrieben in modernem c++
-- [**pomodoro**](https://github.com/notflask/pomodoro) — pomodoro(1) — ein einfacher unix-timer für die pomodoro-technik
-- [**.config**](https://github.com/notflask/.config) — dotfiles für niri/hyprland · neovim · ubuntu/windows
-- [**server-hardening-lab**](https://github.com/notflask/server-hardening-lab) — linux server hardening · praktische labs & writeups
-- [**beginners-quest**](https://github.com/notflask/beginners-quest) — google ctf 2024 · write-ups & solver scripts
+- [**mizu**](https://github.com/notflask/mizu) — schneller pdf- & epub-reader mit vim-tasten
+- [**opal**](https://github.com/notflask/opal) — screenshot-werkzeug für wayland
+- [**gigabyte-control-center**](https://github.com/notflask/gigabyte-control-center) — lüfter, leistung & tastaturlicht für den g5 kf unter linux
+- [**grapedb**](https://github.com/notflask/grapedb) — leichte, persistente key-value-datenbank in c++
+- [**chizik**](https://github.com/notflask/chizik) — schlanke http-server-bibliothek in c++
+- [**pomodoro**](https://github.com/notflask/pomodoro) — einfacher pomodoro-timer für unix
+- [**math**](https://github.com/notflask/math) — meine mathe-paper & typst-bibliotheken
+- [**energy-demand-predictor**](https://github.com/notflask/energy-demand-predictor) — prognose des stromverbrauchs mit machine learning
+- [**server-hardening-lab**](https://github.com/notflask/server-hardening-lab) — linux server hardening, labs & writeups
+- [**beginners-quest**](https://github.com/notflask/beginners-quest) — google ctf 2024, writeups & solver
+- [**skyba.dev**](https://github.com/notflask/skyba.dev) — meine webseite
+- [**.config**](https://github.com/notflask/.config) — dotfiles für niri/hyprland, neovim & windows

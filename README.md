@@ -2,7 +2,7 @@
 
 #### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/werkzeuge-dunkel.svg" /><img src="assets/werkzeuge-hell.svg" alt="werkzeuge" /></picture>
 
-<img src="assets/typst.svg" alt="typst" height="48" /> <img src="https://skillicons.dev/icons?i=c,cpp,python,rust,bash,latex,astro,cmake&theme=dark" alt="c, c++, python, rust, bash, latex, astro, cmake" height="48" />
+<img src="assets/typst.svg" alt="typst" height="48" /> <img src="https://skillicons.dev/icons?i=c,cpp,python,bash,latex,astro,cmake&theme=dark" alt="c, c++, python, bash, latex, astro, cmake" height="48" />
 
 <img src="https://skillicons.dev/icons?i=arch,linux,kali,neovim,clion,git,docker,postman&theme=dark" alt="arch linux, linux, kali, neovim, clion, git, docker, postman" height="48" />
 

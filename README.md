@@ -8,15 +8,15 @@
 
 #### projekte
 
-- [**mizu**](https://github.com/notflask/mizu) — schneller pdf- & epub-reader mit vim-tasten
-- [**opal**](https://github.com/notflask/opal) — screenshot-werkzeug für wayland
-- [**gigabyte-control-center**](https://github.com/notflask/gigabyte-control-center) — lüfter, leistung & tastaturlicht für den g5 kf unter linux
 - [**grapedb**](https://github.com/notflask/grapedb) — leichte, persistente key-value-datenbank in c++
 - [**chizik**](https://github.com/notflask/chizik) — schlanke http-server-bibliothek in c++
-- [**pomodoro**](https://github.com/notflask/pomodoro) — einfacher pomodoro-timer für unix
-- [**math**](https://github.com/notflask/math) — meine mathe-paper & typst-bibliotheken
-- [**energy-demand-predictor**](https://github.com/notflask/energy-demand-predictor) — stromverbrauch in deutschland vorhersagen, lernprojekt
 - [**server-hardening-lab**](https://github.com/notflask/server-hardening-lab) — linux server hardening, labs & writeups
+- [**energy-demand-predictor**](https://github.com/notflask/energy-demand-predictor) — stromverbrauch in deutschland vorhersagen, lernprojekt
+- [**pomodoro**](https://github.com/notflask/pomodoro) — einfacher pomodoro-timer für unix
 - [**beginners-quest**](https://github.com/notflask/beginners-quest) — google ctf 2024, writeups & solver
-- [**skyba.dev**](https://github.com/notflask/skyba.dev) — meine webseite
-- [**.config**](https://github.com/notflask/.config) — dotfiles für niri/hyprland, neovim & windows
+- [**math**](https://github.com/notflask/math) — meine mathe-paper, typst-bibliotheken mit claude gebaut
+- [**mizu**](https://github.com/notflask/mizu) — schneller pdf- & epub-reader mit vim-tasten · mit claude gebaut
+- [**opal**](https://github.com/notflask/opal) — screenshot-werkzeug für wayland · mit claude gebaut
+- [**gigabyte-control-center**](https://github.com/notflask/gigabyte-control-center) — lüfter, leistung & tastaturlicht für den g5 kf unter linux · mit claude gebaut
+- [**skyba.dev**](https://github.com/notflask/skyba.dev) — meine webseite · mit claude gebaut
+- [**.config**](https://github.com/notflask/.config) — dotfiles für niri/hyprland, neovim & windows · teils mit claude

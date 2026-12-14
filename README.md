@@ -1,12 +1,12 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&vCenter=true&width=500&lines=hallo%2C+bin+flask;studiere+meinen+weg+zu+informatik" alt="Typing SVG" />
+<img src="assets/kopf.svg" alt="hallo, bin flask – studiere meinen weg zu informatik" width="100%" />
 
-#### werkzeuge & technologien, die ich benutze
+#### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/werkzeuge-dunkel.svg" /><img src="assets/werkzeuge-hell.svg" alt="werkzeuge" /></picture>
 
 <img src="assets/typst.svg" alt="typst" height="48" /> <img src="https://skillicons.dev/icons?i=c,cpp,python,rust,bash,latex,astro,cmake&theme=dark" alt="c, c++, python, rust, bash, latex, astro, cmake" height="48" />
 
 <img src="https://skillicons.dev/icons?i=arch,linux,kali,neovim,clion,git,docker,postman&theme=dark" alt="arch linux, linux, kali, neovim, clion, git, docker, postman" height="48" />
 
-#### projekte
+#### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projekte-dunkel.svg" /><img src="assets/projekte-hell.svg" alt="projekte" /></picture>
 
 - [**grapedb**](https://github.com/notflask/grapedb) — leichte, persistente key-value-datenbank in c++
 - [**chizik**](https://github.com/notflask/chizik) — schlanke http-server-bibliothek in c++

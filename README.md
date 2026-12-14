@@ -14,7 +14,7 @@
 - [**energy-demand-predictor**](https://github.com/notflask/energy-demand-predictor) — stromverbrauch in deutschland vorhersagen, lernprojekt
 - [**pomodoro**](https://github.com/notflask/pomodoro) — einfacher pomodoro-timer für unix
 - [**beginners-quest**](https://github.com/notflask/beginners-quest) — google ctf 2024, writeups & solver
-- [**math**](https://github.com/notflask/math) — meine mathe-paper, typst-bibliotheken mit claude gebaut
+- [**math**](https://github.com/notflask/math) — meine mathe-paper, selbst geschrieben (nur lib/ mit claude)
 - [**mizu**](https://github.com/notflask/mizu) — schneller pdf- & epub-reader mit vim-tasten · mit claude gebaut
 - [**opal**](https://github.com/notflask/opal) — screenshot-werkzeug für wayland · mit claude gebaut
 - [**gigabyte-control-center**](https://github.com/notflask/gigabyte-control-center) — lüfter, leistung & tastaturlicht für den g5 kf unter linux · mit claude gebaut

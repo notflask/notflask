@@ -2,9 +2,22 @@
 
 #### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/werkzeuge-dunkel.svg" /><img src="assets/werkzeuge-hell.svg" alt="werkzeuge" /></picture>
 
-<img src="assets/typst.svg" alt="typst" height="48" /> <img src="https://skillicons.dev/icons?i=c,cpp,python,bash,latex,astro,cmake&theme=dark" alt="c, c++, python, bash, latex, astro, cmake" height="48" />
-
-<img src="https://skillicons.dev/icons?i=arch,linux,kali,neovim,clion,git,docker,postman&theme=dark" alt="arch linux, linux, kali, neovim, clion, git, docker, postman" height="48" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/c-dunkel.svg" /><img src="assets/technik/c-hell.svg" alt="c" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/cpp-dunkel.svg" /><img src="assets/technik/cpp-hell.svg" alt="c++" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/python-dunkel.svg" /><img src="assets/technik/python-hell.svg" alt="python" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/bash-dunkel.svg" /><img src="assets/technik/bash-hell.svg" alt="bash" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/typst-dunkel.svg" /><img src="assets/technik/typst-hell.svg" alt="typst" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/latex-dunkel.svg" /><img src="assets/technik/latex-hell.svg" alt="latex" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/cmake-dunkel.svg" /><img src="assets/technik/cmake-hell.svg" alt="cmake" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/astro-dunkel.svg" /><img src="assets/technik/astro-hell.svg" alt="astro" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/arch-dunkel.svg" /><img src="assets/technik/arch-hell.svg" alt="arch linux" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/linux-dunkel.svg" /><img src="assets/technik/linux-hell.svg" alt="linux" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/kali-dunkel.svg" /><img src="assets/technik/kali-hell.svg" alt="kali" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/neovim-dunkel.svg" /><img src="assets/technik/neovim-hell.svg" alt="neovim" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/git-dunkel.svg" /><img src="assets/technik/git-hell.svg" alt="git" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/docker-dunkel.svg" /><img src="assets/technik/docker-hell.svg" alt="docker" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/clion-dunkel.svg" /><img src="assets/technik/clion-hell.svg" alt="clion" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technik/postman-dunkel.svg" /><img src="assets/technik/postman-hell.svg" alt="postman" /></picture>
 
 #### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projekte-dunkel.svg" /><img src="assets/projekte-hell.svg" alt="projekte" /></picture>
 

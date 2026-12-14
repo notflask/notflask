@@ -1,6 +1,6 @@
 # Lizenzen
 
-Projekt-Icons: [Phosphor Icons](https://phosphoricons.com), MIT. Claude-Logo: [Simple Icons](https://simpleicons.org), Marke von Anthropic.
+Projekt-Icons: [Phosphor Icons](https://phosphoricons.com), MIT. Technologie-Logos und Claude-Logo: [Simple Icons](https://simpleicons.org) (CC0), Marken der jeweiligen Inhaber.
 
 ```
 MIT License

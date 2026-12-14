@@ -1,4 +1,4 @@
-<img src="assets/kopf.svg" alt="hallo, bin flask – studiere meinen weg zu informatik" width="100%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kopf-dunkel.svg" /><img src="assets/kopf-hell.svg" alt="hallo, ich bin danilo. ich schreibe c und c++, meistens unter linux." width="100%" /></picture>
 
 #### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/werkzeuge-dunkel.svg" /><img src="assets/werkzeuge-hell.svg" alt="werkzeuge" /></picture>
 

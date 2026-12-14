@@ -2,7 +2,9 @@
 
 #### werkzeuge & technologien, die ich benutze
 
-<img src="https://skillicons.dev/icons?i=c,cpp,cmake,python,bash,neovim,clion,latex,postman,git,docker,kali,linux&theme=dark" />
+<img src="assets/typst.svg" alt="typst" height="48" /> <img src="https://skillicons.dev/icons?i=c,cpp,python,rust,bash,latex,astro,cmake&theme=dark" alt="c, c++, python, rust, bash, latex, astro, cmake" height="48" />
+
+<img src="https://skillicons.dev/icons?i=arch,linux,kali,neovim,clion,git,docker,postman&theme=dark" alt="arch linux, linux, kali, neovim, clion, git, docker, postman" height="48" />
 
 #### projekte
 
